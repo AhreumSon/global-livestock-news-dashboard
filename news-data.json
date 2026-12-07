@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "meta": {
-    "data_generated_at": "2026-12-06T12:41:39+09:00",
+    "data_generated_at": "2026-12-07T13:00:15+09:00",
     "dashboard_version": "0.2.0-prototype",
     "timezone": "Asia/Seoul",
     "data_mode": "external_json_auto",
@@ -11,14 +11,14 @@
     "sources_stale": 0,
     "run_status": "success"
   },
-  "last_updated": "2026-12-06 12:41 KST",
+  "last_updated": "2026-12-07 13:00 KST",
   "sources": [
     {
       "name": "Feed Strategy",
       "source_url": "https://www.feedstrategy.com/",
       "status": "success",
-      "last_success_at": "2026-12-06T12:41:39+09:00",
-      "last_attempt_at": "2026-12-06T12:41:39+09:00",
+      "last_success_at": "2026-12-07T13:00:15+09:00",
+      "last_attempt_at": "2026-12-07T13:00:15+09:00",
       "collection_method": "rss",
       "error_message": "",
       "articles": [
@@ -28,7 +28,7 @@
           "title": "When is it worth paying for more detail from a salmonella sample?",
           "url": "https://www.feedstrategy.com/animal-feed-additives-ingredients/article/16579630/when-is-it-worth-paying-for-more-detail-from-a-salmonella-sample",
           "published_date": "2026-12-02",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "A EuroTier biosecurity panel reveals how strain-level DNA fingerprinting can identify the source of recurring positives for poultry...",
           "category": "Disease / Biosecurity",
           "species": [
@@ -53,7 +53,7 @@
           "title": "Corn, soybean prices dip as USDA cuts demand expectations",
           "url": "https://www.feedstrategy.com/business-markets/commodities/article/16542340/corn-and-soybean-prices-drop-after-usda-cuts-demand",
           "published_date": "2026-11-24",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "USDA may have been overestimating demand for U.S. corn for several months, economist says.",
           "category": "Market / Trade",
           "species": [
@@ -76,7 +76,7 @@
           "title": "Automated truck receiving keeps grain moving when every minute counts",
           "url": "https://www.feedstrategy.com/feed-mill-of-the-future/automation/article/16542197/automated-truck-receiving-keeps-grain-moving-when-every-minute-counts",
           "published_date": "2026-11-20",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "From RFID check-in to unattended scales, automation helps grain elevators and feed mills handle peak-season traffic with fewer...",
           "category": "Unclassified",
           "species": [
@@ -96,7 +96,7 @@
           "title": "From automation to autonomy: What holds feed mills back?",
           "url": "https://www.feedstrategy.com/feed-mill-of-the-future/article/15834312/feed-mill-autonomy-technology-vs-real-barriers",
           "published_date": "2026-11-18",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Robots, digital twins and predictive maintenance are ready, but legacy infrastructure, unclear ROI and integration hurdles keep...",
           "category": "Unclassified",
           "species": [
@@ -114,7 +114,7 @@
           "title": "Can coarser sorghum support broiler performance while lowering costs?",
           "url": "https://www.feedstrategy.com/animal-feed-additives-ingredients/article/15834037/can-coarser-sorghum-support-broiler-performance-while-lowering-costs",
           "published_date": "2026-11-17",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "A recent study finds modern US grain sorghum supports broiler performance, gizzard development, improved ingredient flowability...",
           "category": "Animal Nutrition",
           "species": [
@@ -135,7 +135,7 @@
           "title": "Why probiotics do not always deliver consistent results",
           "url": "https://www.feedstrategy.com/animal-feed-additives-ingredients/feed-additives/article/15834039/why-probiotics-do-not-always-deliver-consistent-results",
           "published_date": "2026-11-16",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Probiotics may not always deliver consistent results because we ask them to behave like non-living additives in systems that are...",
           "category": "Feed Additives",
           "species": [
@@ -156,7 +156,7 @@
           "title": "The path to a PRRS-free world: Managing and overcoming virus challenges",
           "url": "https://www.feedstrategy.com/animal-health-veterinary/livestock-poultry-diseases/pig-health-disease/article/16425325/the-path-to-a-prrsfree-world-managing-and-overcoming-virus-challenges",
           "published_date": "2026-11-12",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Dr. Scott Dee shares research on virus spread via fomites, air and contaminated feed, and explains how a next-generation biosecurity...",
           "category": "Disease / Biosecurity",
           "species": [
@@ -176,7 +176,7 @@
           "title": "Beyond additives: How feed manufacturing shapes swine gut health",
           "url": "https://www.feedstrategy.com/animal-nutrition/swine/article/15835126/how-feed-mill-decisions-impact-pig-gut-health",
           "published_date": "2026-11-09",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Because fine grinding improves feed conversion but increases ulcer risk, feed mills must choose biological compromise over efficiency...",
           "category": "Feed Additives",
           "species": [
@@ -198,18 +198,18 @@
       "name": "All About Feed",
       "source_url": "https://www.allaboutfeed.net/",
       "status": "success",
-      "last_success_at": "2026-12-06T12:41:39+09:00",
-      "last_attempt_at": "2026-12-06T12:41:39+09:00",
+      "last_success_at": "2026-12-07T13:00:15+09:00",
+      "last_attempt_at": "2026-12-07T13:00:15+09:00",
       "collection_method": "listing",
       "error_message": "",
       "articles": [
         {
-          "id": "all-about-feed-20261206-9878e564c9",
+          "id": "all-about-feed-20261207-717a7399bd",
           "source": "All About Feed",
           "title": "Dec 4 News All About Feed Coming Soon: Mycotoxin special 2027 The Mycotoxins Special 2027 will explore emerging risks, research and practical solutions for managing mycotoxins in feed and livestock production.",
           "url": "https://www.foodagribusiness.world/feed/coming-soon-mycotoxin-special-2027",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Dec 4 News All About Feed Coming Soon: Mycotoxin special 2027 The Mycotoxins Special 2027 will explore emerging risks, research and practical solutions for managing mycotoxins in feed and livestock production.",
           "category": "Feed Additives",
           "species": [
@@ -225,12 +225,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261206-efffb2808d",
+          "id": "all-about-feed-20261207-bca3a7e09a",
           "source": "All About Feed",
           "title": "All About Feed Closing the knowledge gap in mycotoxin risk management Nov 29 Article",
           "url": "https://www.foodagribusiness.world/feed/closing-the-knowledge-gap-in-mycotoxin-risk-management",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "All About Feed Closing the knowledge gap in mycotoxin risk management Nov 29 Article",
           "category": "Feed Additives",
           "species": [
@@ -245,37 +245,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261206-364caa72ee",
-          "source": "All About Feed",
-          "title": "Dec 5 News All About Feed UK-EU SPS deal: What it means for animal feed The UK and EU’s new Sanitary and Phytosanitary (SPS) agreement has been hailed by farming and food industry organisations as the most significant reset in agri-food trade since Brexit, but the deal is also creating debate around future animal welfare standards and regulatory flexibility. The agreement promises simpler trade, lower costs, fewer border inspections and closer cooperation on disease prevention for the animal feed sector. However, it also means a greater degree of alignment with EU regulations, raising questions about how much freedom the UK will retain to diverge on future welfare, feed and livestock production policies. UK-...",
-          "url": "https://www.foodagribusiness.world/feed/uk-eu-sps-deal-what-it-means-for-animal-feed",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
-          "summary": "Dec 5 News All About Feed UK-EU SPS deal: What it means for animal feed The UK and EU’s new Sanitary and Phytosanitary (SPS) agreement has been hailed by farming and food industry organisations as the most significant reset in agri-food trade since Brexit, but",
-          "category": "Market / Trade",
-          "species": [
-            "Multi-species"
-          ],
-          "priority": "Medium",
-          "priority_score": 46,
-          "keywords": [
-            "regulation",
-            "production",
-            "standard",
-            "disease",
-            "trade",
-            "cost"
-          ],
-          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
-          "collection_method": "listing"
-        },
-        {
-          "id": "all-about-feed-20261206-f6d60dff7f",
+          "id": "all-about-feed-20261207-cf3bb9df0d",
           "source": "All About Feed",
           "title": "All About Feed Partner Expanding the gut health toolkit with feed solutions Nov 28 Article",
           "url": "https://www.foodagribusiness.world/feed/expanding-the-gut-health-toolkit-with-feed-solutions",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "All About Feed Partner Expanding the gut health toolkit with feed solutions Nov 28 Article",
           "category": "Unclassified",
           "species": [
@@ -290,12 +265,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261206-0d8f69dfaa",
+          "id": "all-about-feed-20261207-07a63c40f9",
           "source": "All About Feed",
           "title": "Poultry World Partner Gut health as a foundation for food safety Nov 25 Article",
           "url": "https://www.foodagribusiness.world/poultry/gut-health-as-a-foundation-for-food-safety",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Poultry World Partner Gut health as a foundation for food safety Nov 25 Article",
           "category": "Unclassified",
           "species": [
@@ -311,12 +286,34 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261206-d8031a5c67",
+          "id": "all-about-feed-20261207-7909b2dedf",
+          "source": "All About Feed",
+          "title": "Dec 6 News All About Feed Hungary faces corn shortage as contamination threatens feed supplies Hungary’s feed industry braces for trouble ahead as extreme summer conditions leave around half of the country’s corn crop unsuitable for feed production. Corn shortage threatens feed Hungary’s feed manufacturers could face a corn shortage this season due to high mycotoxin contamination, Tibor Csitkovics, owner of Hungarian feed producer Agrofeed, warned in an interview with agricultural news portal Magro.“Of the 1.5 million tonnes of domestic corn production, at least half, in my opinion, may be contaminated with aflatoxin to a degree that makes it unsuitable for animal feed,” - Tibor Csitkovics, owner of Agrofeed Hungary’s annual corn...",
+          "url": "https://www.foodagribusiness.world/feed/hungary-faces-corn-shortage-as-contamination-threatens-feed-supplies",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
+          "summary": "Dec 6 News All About Feed Hungary faces corn shortage as contamination threatens feed supplies Hungary’s feed industry braces for trouble ahead as extreme summer conditions leave around half of the country’s corn crop unsuitable for feed production. Corn short",
+          "category": "Market / Trade",
+          "species": [
+            "Multi-species"
+          ],
+          "priority": "Low",
+          "priority_score": 38,
+          "keywords": [
+            "production",
+            "mycotoxin",
+            "corn"
+          ],
+          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
+          "collection_method": "listing"
+        },
+        {
+          "id": "all-about-feed-20261207-8f7c35c3e4",
           "source": "All About Feed",
           "title": "All About Feed Nov 9 Video Feed Talks: The power of phytogenics",
           "url": "https://www.foodagribusiness.world/feed/feed-talks-the-power-of-phytogenics",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "All About Feed Nov 9 Video Feed Talks: The power of phytogenics",
           "category": "Feed Additives",
           "species": [
@@ -331,13 +328,13 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261206-58c99845d7",
+          "id": "all-about-feed-20261207-e1fd4e0e6c",
           "source": "All About Feed",
-          "title": "Dec 4 Analysis All About Feed European wheat prices rise as war disrupts grain exports European wheat prices rise as the Russia-Ukraine war disrupts exports, while currency shifts and harvest outlooks shape global markets.",
-          "url": "https://www.foodagribusiness.world/feed/european-wheat-prices-rise-as-war-disrupts-grain-exports",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
-          "summary": "Dec 4 Analysis All About Feed European wheat prices rise as war disrupts grain exports European wheat prices rise as the Russia-Ukraine war disrupts exports, while currency shifts and harvest outlooks shape global markets.",
+          "title": "Dec 5 News All About Feed UK-EU SPS deal: What it means for animal feed UK-EU SPS pact may revive agri-food trade after Brexit, cut border costs and checks, but leaves animal welfare and future UK rule-making in question.",
+          "url": "https://www.foodagribusiness.world/feed/uk-eu-sps-deal-what-it-means-for-animal-feed",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
+          "summary": "Dec 5 News All About Feed UK-EU SPS deal: What it means for animal feed UK-EU SPS pact may revive agri-food trade after Brexit, cut border costs and checks, but leaves animal welfare and future UK rule-making in question.",
           "category": "Market / Trade",
           "species": [
             "Multi-species"
@@ -345,20 +342,19 @@
           "priority": "Low",
           "priority_score": 28,
           "keywords": [
-            "export",
-            "market",
-            "price"
+            "trade",
+            "cost"
           ],
           "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261206-12d65d3306",
+          "id": "all-about-feed-20261207-25c663919c",
           "source": "All About Feed",
           "title": "All About Feed Insect protein: A potential methane mitigation tool for ruminants Dec 2 News",
           "url": "https://www.foodagribusiness.world/feed/insect-protein-a-potential-methane-mitigation-tool-for-ruminants",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "All About Feed Insect protein: A potential methane mitigation tool for ruminants Dec 2 News",
           "category": "Animal Nutrition",
           "species": [
@@ -380,18 +376,41 @@
       "name": "Feed & Additive Magazine",
       "source_url": "https://www.feedandadditive.com/",
       "status": "success",
-      "last_success_at": "2026-12-06T12:41:39+09:00",
-      "last_attempt_at": "2026-12-06T12:41:39+09:00",
+      "last_success_at": "2026-12-07T13:00:15+09:00",
+      "last_attempt_at": "2026-12-07T13:00:15+09:00",
       "collection_method": "rss",
       "error_message": "",
       "articles": [
+        {
+          "id": "feed-additive-magazine-20261206-14260ba71d",
+          "source": "Feed & Additive Magazine",
+          "title": "Biovet strengthens its presence in Latin America at OVUM 2026",
+          "url": "https://www.feedandadditive.com/biovet-strengthens-its-presence-in-latin-america-at-ovum-2026/",
+          "published_date": "2026-12-06",
+          "collected_at": "2026-12-07T13:00:15+09:00",
+          "summary": "Biovet presented its natural solutions for poultry production at OVUM 2026 in Guatemala. The event provided opportunities for technical exchanges and closer collaboration with regional industry professionals. Biovet S.A. concluded its participation in OVUM 202",
+          "category": "Feed Additives",
+          "species": [
+            "Poultry"
+          ],
+          "priority": "Low",
+          "priority_score": 32,
+          "keywords": [
+            "production",
+            "additive",
+            "poultry",
+            "hen"
+          ],
+          "why_it_matters": "production, additive, poultry, hen 관련 첨가제 claim, 작용기전, 적용 축종, 경쟁제품 포지셔닝을 점검할 필요가 있습니다.",
+          "collection_method": "rss"
+        },
         {
           "id": "feed-additive-magazine-20261205-698606296e",
           "source": "Feed & Additive Magazine",
           "title": "BIO-UV Group expands aquaculture presence in Asia-Pacific",
           "url": "https://www.feedandadditive.com/bio-uv-group-expands-aquaculture-presence-in-asia-pacific/",
           "published_date": "2026-12-05",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "BIO-UV Group has formed new partnerships in South Korea and Australia to expand its aquaculture business. The company is also strengthening existing partnerships in Japan, Thailand and Vietnam. BIO-UV Group, a specialist in water treatment and disinfection sys",
           "category": "Feed Additives",
           "species": [
@@ -414,7 +433,7 @@
           "title": "IFIF and FAO strengthen cooperation for sustainable animal feed",
           "url": "https://www.feedandadditive.com/ifif-and-fao-strengthen-cooperation-for-sustainable-animal-feed/",
           "published_date": "2026-12-04",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "IFIF and FAO underlined their commitment to safe, nutritious and sustainable animal feed. Feed safety, regulatory convergence, nutritional innovation and environmental sustainability were key areas of discussion at the 25th Annual Meeting in Rome. The organisa",
           "category": "Regulation",
           "species": [
@@ -428,8 +447,8 @@
             "feed safety",
             "nutrition",
             "additive",
-            "hen",
-            "fao"
+            "fao",
+            "hen"
           ],
           "why_it_matters": "규제·품질·안전 관련 이슈이므로 제품 등록, 표시 claim, 원료 추적성, 고객 커뮤니케이션 리스크를 점검할 필요가 있습니다.",
           "collection_method": "rss"
@@ -440,7 +459,7 @@
           "title": "Dairy sustainability targets at risk without greater support for farmers",
           "url": "https://www.feedandadditive.com/dairy-sustainability-targets-at-risk-without-greater-support-for-farmers/",
           "published_date": "2026-12-04",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "High costs and uncertain financial returns remain major barriers to sustainable dairy farming. An international debate hosted by Adisseo highlighted the importance of feed efficiency and financial incentives. An international dairy sustainability debate hosted",
           "category": "Market / Trade",
           "species": [
@@ -465,7 +484,7 @@
           "title": "Novus adds feed manufacturing veteran to methionine team",
           "url": "https://www.feedandadditive.com/novus-adds-feed-manufacturing-veteran-to-methionine-team/",
           "published_date": "2026-12-03",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Michael Holland brings more than 15 years of feed manufacturing experience to Novus. His expertise covers feed mill operations, food safety and mechanical troubleshooting. Michael Holland has joined Novus as senior liquid systems and sales specialist on its me",
           "category": "Feed Additives",
           "species": [
@@ -485,7 +504,7 @@
           "title": "Protective function: The role of antioxidants in modern pet food",
           "url": "https://www.feedandadditive.com/protective-function-the-role-of-antioxidants-in-modern-pet-food/",
           "published_date": "2026-12-02",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "References: 1. Vuthisopon, S., Kamonpatana, P., Promhuad, K., Srisa, A., Wongphan, P., Seubsai, A., et al. (2026). Advances in functional pet food research: Health-driven ingredients, nutritional targets and evidence-based claims. Animals, 16(8), 1222. https:/",
           "category": "Feed Additives",
           "species": [
@@ -507,7 +526,7 @@
           "title": "Nutreco reveals two Management Board appointments",
           "url": "https://www.feedandadditive.com/nutreco-reveals-two-management-board-appointments/",
           "published_date": "2026-12-02",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Nutreco is strengthening its Management Board with two appointments in human resources and supply chain management. The incoming executives bring extensive international experience across multiple industries. Nutreco, an SHV company, has announced two new appo",
           "category": "Feed Additives",
           "species": [
@@ -529,7 +548,7 @@
           "title": "Novus to present coccidiosis research at INNOZH",
           "url": "https://www.feedandadditive.com/novus-to-present-coccidiosis-research-at-innozh/",
           "published_date": "2026-12-02",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "The role of nutritional strategies in coccidiosis management will be in focus at the INNOZH meeting in France, where Novus will highlight research using transcriptomics to assess intestinal health. Novus will present research on coccidiosis, intestinal integri",
           "category": "Feed Additives",
           "species": [
@@ -543,30 +562,6 @@
           ],
           "why_it_matters": "nutrition, additive 관련 첨가제 claim, 작용기전, 적용 축종, 경쟁제품 포지셔닝을 점검할 필요가 있습니다.",
           "collection_method": "rss"
-        },
-        {
-          "id": "feed-additive-magazine-20261202-577a902858",
-          "source": "Feed & Additive Magazine",
-          "title": "Kemin launches CLOSTAT Calf for pre-weaned calves",
-          "url": "https://www.feedandadditive.com/kemin-launches-clostat-calf-for-pre-weaned-calves/",
-          "published_date": "2026-12-02",
-          "collected_at": "2026-12-06T12:41:39+09:00",
-          "summary": "Kemin is extending its CLOSTAT platform to early-life nutrition. The new microbial solution is designed for use in both milk replacer and whole-milk feeding programmes. Kemin Industries has announced the launch of CLOSTAT® Calf, a direct-fed microbial specific",
-          "category": "Feed Additives",
-          "species": [
-            "Swine",
-            "Ruminant"
-          ],
-          "priority": "Low",
-          "priority_score": 32,
-          "keywords": [
-            "nutrition",
-            "additive",
-            "weaned",
-            "calf"
-          ],
-          "why_it_matters": "nutrition, additive, weaned, calf 관련 첨가제 claim, 작용기전, 적용 축종, 경쟁제품 포지셔닝을 점검할 필요가 있습니다.",
-          "collection_method": "rss"
         }
       ]
     },
@@ -574,18 +569,18 @@
       "name": "The Pig Site",
       "source_url": "https://www.thepigsite.com/",
       "status": "success",
-      "last_success_at": "2026-12-06T12:41:39+09:00",
-      "last_attempt_at": "2026-12-06T12:41:39+09:00",
+      "last_success_at": "2026-12-07T13:00:15+09:00",
+      "last_attempt_at": "2026-12-07T13:00:15+09:00",
       "collection_method": "listing",
       "error_message": "",
       "articles": [
         {
-          "id": "the-pig-site-20261206-5cd0d35cf6",
+          "id": "the-pig-site-20261207-f8f3b6a394",
           "source": "The Pig Site",
           "title": "Philippine pork imports fill gap left by ASF",
           "url": "https://www.thepigsite.com/news/2026/12/philippine-pork-imports-fill-gap-left-by-asf",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Philippine pork imports fill gap left by ASF",
           "category": "Disease / Biosecurity",
           "species": [
@@ -602,12 +597,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261206-501def587e",
+          "id": "the-pig-site-20261207-5fb85cc572",
           "source": "The Pig Site",
           "title": "Policy and regulation",
           "url": "https://www.thepigsite.com/policy-and-regulation",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Policy and regulation",
           "category": "Regulation",
           "species": [
@@ -623,12 +618,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261206-ae2a60526b",
+          "id": "the-pig-site-20261207-6610b9613e",
           "source": "The Pig Site",
           "title": "FAO urges policy shift to support healthy diets",
           "url": "https://www.thepigsite.com/news/2026/12/fao-urges-policy-shift-to-support-healthy-diets",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "FAO urges policy shift to support healthy diets",
           "category": "Regulation",
           "species": [
@@ -645,12 +640,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261206-5956a526fa",
+          "id": "the-pig-site-20261207-f206fa19d9",
           "source": "The Pig Site",
           "title": "Markets and economics",
           "url": "https://www.thepigsite.com/trends/markets-and-economics",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Markets and economics",
           "category": "Market / Trade",
           "species": [
@@ -665,12 +660,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261206-c1522159c8",
+          "id": "the-pig-site-20261207-4689b80526",
           "source": "The Pig Site",
           "title": "Human health and nutrition",
           "url": "https://www.thepigsite.com/policy-and-regulation/human-health-and-nutrition",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Human health and nutrition",
           "category": "Animal Nutrition",
           "species": [
@@ -685,12 +680,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261206-a4d55d17eb",
+          "id": "the-pig-site-20261207-f7419b5c67",
           "source": "The Pig Site",
           "title": "Genetics & reproduction",
           "url": "https://www.thepigsite.com/genetics-and-reproduction-2",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Genetics & reproduction",
           "category": "Market / Trade",
           "species": [
@@ -705,12 +700,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261206-7302802db6",
+          "id": "the-pig-site-20261207-62fec758be",
           "source": "The Pig Site",
           "title": "Research & innovation",
           "url": "https://www.thepigsite.com/research-and-innovation",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Research & innovation",
           "category": "Unclassified",
           "species": [
@@ -723,12 +718,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261206-2311fcd674",
+          "id": "the-pig-site-20261207-d113964845",
           "source": "The Pig Site",
           "title": "Lean hog futures edge higher - CME",
           "url": "https://www.thepigsite.com/news/2026/12/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Lean hog futures edge higher - CME",
           "category": "Unclassified",
           "species": [
@@ -746,18 +741,18 @@
       "name": "The Poultry Site",
       "source_url": "https://www.thepoultrysite.com/",
       "status": "success",
-      "last_success_at": "2026-12-06T12:41:39+09:00",
-      "last_attempt_at": "2026-12-06T12:41:39+09:00",
+      "last_success_at": "2026-12-07T13:00:15+09:00",
+      "last_attempt_at": "2026-12-07T13:00:15+09:00",
       "collection_method": "listing",
       "error_message": "",
       "articles": [
         {
-          "id": "the-poultry-site-20261206-c55dea2a5d",
+          "id": "the-poultry-site-20261207-4282731734",
           "source": "The Poultry Site",
           "title": "Policy and regulation",
           "url": "https://www.thepoultrysite.com/markets-policy-2/policy-and-regulation",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Policy and regulation",
           "category": "Regulation",
           "species": [
@@ -773,12 +768,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261206-a5b9015d92",
+          "id": "the-poultry-site-20261207-f81b8e49f2",
           "source": "The Poultry Site",
           "title": "Spain bans outdoor poultry rearing in high-risk areas",
           "url": "https://www.thepoultrysite.com/news/2026/12/spain-bans-outdoor-poultry-rearing-in-high-risk-areas",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Spain bans outdoor poultry rearing in high-risk areas",
           "category": "Regulation",
           "species": [
@@ -794,12 +789,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261206-9482038227",
+          "id": "the-poultry-site-20261207-02c9e5f5ab",
           "source": "The Poultry Site",
           "title": "FAO urges policy shift to support healthy diets",
           "url": "https://www.thepoultrysite.com/news/2026/12/fao-urges-policy-shift-to-support-healthy-diets",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "FAO urges policy shift to support healthy diets",
           "category": "Regulation",
           "species": [
@@ -816,12 +811,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261206-b971b5198e",
+          "id": "the-poultry-site-20261207-419855a6a8",
           "source": "The Poultry Site",
           "title": "Human health and nutrition",
           "url": "https://www.thepoultrysite.com/markets-policy-2/policy-and-regulation/human-health-nutrition",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Human health and nutrition",
           "category": "Animal Nutrition",
           "species": [
@@ -836,12 +831,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261206-9dd773d631",
+          "id": "the-poultry-site-20261207-141e0781c7",
           "source": "The Poultry Site",
           "title": "JBS completes Oman multiprotein joint venture",
           "url": "https://www.thepoultrysite.com/news/2026/12/jbs-completes-oman-multiprotein-joint-venture",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "JBS completes Oman multiprotein joint venture",
           "category": "Animal Nutrition",
           "species": [
@@ -856,12 +851,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261206-92a235c700",
+          "id": "the-poultry-site-20261207-08bd3c9ed8",
           "source": "The Poultry Site",
           "title": "Genetics & breeding",
           "url": "https://www.thepoultrysite.com/genetics-breeding-2",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Genetics & breeding",
           "category": "Unclassified",
           "species": [
@@ -874,12 +869,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261206-515a8830ed",
+          "id": "the-poultry-site-20261207-52f6b3b1d6",
           "source": "The Poultry Site",
           "title": "Equipment & innovation",
           "url": "https://www.thepoultrysite.com/equipment-innovation",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "Equipment & innovation",
           "category": "Unclassified",
           "species": [
@@ -892,12 +887,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261206-898e182bb3",
+          "id": "the-poultry-site-20261207-a3c543c8e9",
           "source": "The Poultry Site",
           "title": "US food maker Hormel misses estimates on retail weakness",
           "url": "https://www.thepoultrysite.com/news/2026/12/us-food-maker-hormel-misses-estimates-on-retail-weakness",
-          "published_date": "2026-12-06",
-          "collected_at": "2026-12-06T12:41:39+09:00",
+          "published_date": "2026-12-07",
+          "collected_at": "2026-12-07T13:00:15+09:00",
           "summary": "US food maker Hormel misses estimates on retail weakness",
           "category": "Unclassified",
           "species": [
