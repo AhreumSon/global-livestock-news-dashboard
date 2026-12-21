@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "meta": {
-    "data_generated_at": "2026-12-20T10:41:31+09:00",
+    "data_generated_at": "2026-12-21T10:50:55+09:00",
     "dashboard_version": "0.2.0-prototype",
     "timezone": "Asia/Seoul",
     "data_mode": "external_json_auto",
@@ -11,14 +11,14 @@
     "sources_stale": 0,
     "run_status": "success"
   },
-  "last_updated": "2026-12-20 10:41 KST",
+  "last_updated": "2026-12-21 10:50 KST",
   "sources": [
     {
       "name": "Feed Strategy",
       "source_url": "https://www.feedstrategy.com/",
       "status": "success",
-      "last_success_at": "2026-12-20T10:41:31+09:00",
-      "last_attempt_at": "2026-12-20T10:41:31+09:00",
+      "last_success_at": "2026-12-21T10:50:55+09:00",
+      "last_attempt_at": "2026-12-21T10:50:55+09:00",
       "collection_method": "rss",
       "error_message": "",
       "articles": [
@@ -28,7 +28,7 @@
           "title": "New fermentation technique could cut cost of single-cell protein",
           "url": "https://www.feedstrategy.com/animal-feed-additives-ingredients/alternative-protein/article/16581243/new-fermentation-process-could-lower-singlecell-protein-costs-researchers",
           "published_date": "2026-12-12",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Though still in early stages of research, University of Queensland scientists hope the new technique will bring the cost of single-cell...",
           "category": "Animal Nutrition",
           "species": [
@@ -49,7 +49,7 @@
           "title": "AEB: Egg producers face rising feed, fuel costs",
           "url": "https://www.feedstrategy.com/business-markets/article/16580846/aeb-egg-producers-face-rising-feed-fuel-costs",
           "published_date": "2026-12-10",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Wholesale egg prices have grown since mid-November, but producers are paying more for feed, fuel and packaging than they did a...",
           "category": "Market / Trade",
           "species": [
@@ -71,7 +71,7 @@
           "title": "When is it worth paying for more detail from a salmonella sample?",
           "url": "https://www.feedstrategy.com/animal-feed-additives-ingredients/article/16579630/when-is-it-worth-paying-for-more-detail-from-a-salmonella-sample",
           "published_date": "2026-12-02",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "A EuroTier biosecurity panel reveals how strain-level DNA fingerprinting can identify the source of recurring positives for poultry...",
           "category": "Disease / Biosecurity",
           "species": [
@@ -96,7 +96,7 @@
           "title": "Corn, soybean prices dip as USDA cuts demand expectations",
           "url": "https://www.feedstrategy.com/business-markets/commodities/article/16542340/corn-and-soybean-prices-drop-after-usda-cuts-demand",
           "published_date": "2026-11-24",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "USDA may have been overestimating demand for U.S. corn for several months, economist says.",
           "category": "Market / Trade",
           "species": [
@@ -119,7 +119,7 @@
           "title": "Automated truck receiving keeps grain moving when every minute counts",
           "url": "https://www.feedstrategy.com/feed-mill-of-the-future/automation/article/16542197/automated-truck-receiving-keeps-grain-moving-when-every-minute-counts",
           "published_date": "2026-11-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "From RFID check-in to unattended scales, automation helps grain elevators and feed mills handle peak-season traffic with fewer...",
           "category": "Unclassified",
           "species": [
@@ -139,7 +139,7 @@
           "title": "From automation to autonomy: What holds feed mills back?",
           "url": "https://www.feedstrategy.com/feed-mill-of-the-future/article/15834312/feed-mill-autonomy-technology-vs-real-barriers",
           "published_date": "2026-11-18",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Robots, digital twins and predictive maintenance are ready, but legacy infrastructure, unclear ROI and integration hurdles keep...",
           "category": "Unclassified",
           "species": [
@@ -157,7 +157,7 @@
           "title": "Can coarser sorghum support broiler performance while lowering costs?",
           "url": "https://www.feedstrategy.com/animal-feed-additives-ingredients/article/15834037/can-coarser-sorghum-support-broiler-performance-while-lowering-costs",
           "published_date": "2026-11-17",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "A recent study finds modern US grain sorghum supports broiler performance, gizzard development, improved ingredient flowability...",
           "category": "Animal Nutrition",
           "species": [
@@ -178,7 +178,7 @@
           "title": "Why probiotics do not always deliver consistent results",
           "url": "https://www.feedstrategy.com/animal-feed-additives-ingredients/feed-additives/article/15834039/why-probiotics-do-not-always-deliver-consistent-results",
           "published_date": "2026-11-16",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Probiotics may not always deliver consistent results because we ask them to behave like non-living additives in systems that are...",
           "category": "Feed Additives",
           "species": [
@@ -199,18 +199,18 @@
       "name": "All About Feed",
       "source_url": "https://www.allaboutfeed.net/",
       "status": "success",
-      "last_success_at": "2026-12-20T10:41:31+09:00",
-      "last_attempt_at": "2026-12-20T10:41:31+09:00",
+      "last_success_at": "2026-12-21T10:50:55+09:00",
+      "last_attempt_at": "2026-12-21T10:50:55+09:00",
       "collection_method": "listing",
       "error_message": "",
       "articles": [
         {
-          "id": "all-about-feed-20261220-5fc8e48b59",
+          "id": "all-about-feed-20261221-c42faad759",
           "source": "All About Feed",
           "title": "Poultry World Gut health intervention: From trial to commercial broilers Dec 16 Article",
           "url": "https://www.foodagribusiness.world/poultry/gut-health-intervention-from-trial-to-commercial-broilers",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Poultry World Gut health intervention: From trial to commercial broilers Dec 16 Article",
           "category": "Animal Nutrition",
           "species": [
@@ -220,19 +220,19 @@
           "priority_score": 48,
           "keywords": [
             "gut health",
-            "broiler",
-            "poultry"
+            "poultry",
+            "broiler"
           ],
           "why_it_matters": "Poultry 영양 전략과 성장성, FCR, 소화율, nutrient utilization claim 연결 가능성을 검토할 필요가 있습니다.",
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261220-5e091db00b",
+          "id": "all-about-feed-20261221-12b616fec5",
           "source": "All About Feed",
           "title": "All About Feed Partner Gut health in poultry: Timing matters more than ever Dec 11",
           "url": "https://www.foodagribusiness.world/feed/gut-health-in-poultry-timing-matters-more-than-ever",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "All About Feed Partner Gut health in poultry: Timing matters more than ever Dec 11",
           "category": "Unclassified",
           "species": [
@@ -248,12 +248,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261220-035c9c2f7e",
+          "id": "all-about-feed-20261221-d3b360be12",
           "source": "All About Feed",
           "title": "Dec 17 All About Feed Premium Soy deserves a more accurate nutrition label The soybean trade still relies on limited information and outdated analysis methods. This must change, and the US soybean sector is leading by adding data to this commodity that goes far beyond standard crude protein levels. The soybean trade, like that of other major commodities such as maize and grains, dates back hundreds of years. In the 2025/26 marketing year, 429.46 million metric tonnes (MT) of soybeans were produced (source: USDA), representing a market worth more than US$ 80 billion. China, the USA and the European Union (EU) are the largest consumers of SBM, driven by their large livestock industries. But soy quality varies with...",
           "url": "https://www.foodagribusiness.world/feed/soy-deserves-a-more-accurate-nutrition-label",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Dec 17 All About Feed Premium Soy deserves a more accurate nutrition label The soybean trade still relies on limited information and outdated analysis methods. This must change, and the US soybean sector is leading by adding data to this commodity that goes fa",
           "category": "Market / Trade",
           "species": [
@@ -262,11 +262,11 @@
           "priority": "Low",
           "priority_score": 36,
           "keywords": [
-            "nutrition",
             "commodity",
+            "nutrition",
             "standard",
-            "protein",
             "soybean",
+            "protein",
             "market",
             "trade"
           ],
@@ -274,12 +274,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261220-4639e56fc3",
+          "id": "all-about-feed-20261221-614bab5265",
           "source": "All About Feed",
           "title": "All About Feed Using data to strengthen Salmonella control Dec 14 Article",
           "url": "https://www.foodagribusiness.world/feed/using-data-to-strengthen-salmonella-control",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "All About Feed Using data to strengthen Salmonella control Dec 14 Article",
           "category": "Disease / Biosecurity",
           "species": [
@@ -297,12 +297,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261220-600200337f",
+          "id": "all-about-feed-20261221-643cd8c218",
           "source": "All About Feed",
           "title": "All About Feed Nov 9 Video Feed Talks: The power of phytogenics",
           "url": "https://www.foodagribusiness.world/feed/feed-talks-the-power-of-phytogenics",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "All About Feed Nov 9 Video Feed Talks: The power of phytogenics",
           "category": "Feed Additives",
           "species": [
@@ -317,12 +317,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261220-84f17a0820",
+          "id": "all-about-feed-20261221-94951a7a17",
           "source": "All About Feed",
           "title": "Dec 16 All About Feed Partner Are we still judging mineral oxides by yesterday’s standards? Animine examines why modern specialty mineral oxides deserve to be evaluated beyond traditional assumptions about bioavailability and performance.",
           "url": "https://www.foodagribusiness.world/feed/are-we-still-judging-mineral-oxides-by-yesterday-s-standards",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Dec 16 All About Feed Partner Are we still judging mineral oxides by yesterday’s standards? Animine examines why modern specialty mineral oxides deserve to be evaluated beyond traditional assumptions about bioavailability and performance.",
           "category": "Animal Nutrition",
           "species": [
@@ -338,12 +338,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261220-6ff3d2362c",
+          "id": "all-about-feed-20261221-c12e0eaa2d",
           "source": "All About Feed",
           "title": "Dec 16 All About Feed Premium Rising operating costs squeeze feed-mill margins",
           "url": "https://www.foodagribusiness.world/feed/rising-operating-costs-squeeze-feed-mill-margins",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Dec 16 All About Feed Premium Rising operating costs squeeze feed-mill margins",
           "category": "Market / Trade",
           "species": [
@@ -358,12 +358,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "all-about-feed-20261220-4da0cf02d9",
+          "id": "all-about-feed-20261221-3b77f50c24",
           "source": "All About Feed",
           "title": "Agribusiness Arno van der Aa, Orffa: “Producers are now better able to match farm problems with solutions” Dec 17 Interview",
           "url": "https://www.foodagribusiness.world/agribusiness/arno-van-der-aa-orffa-producers-are-now-better-able-to-match-farm-problems-with-solutions",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Agribusiness Arno van der Aa, Orffa: “Producers are now better able to match farm problems with solutions” Dec 17 Interview",
           "category": "Unclassified",
           "species": [
@@ -381,8 +381,8 @@
       "name": "Feed & Additive Magazine",
       "source_url": "https://www.feedandadditive.com/",
       "status": "success",
-      "last_success_at": "2026-12-20T10:41:31+09:00",
-      "last_attempt_at": "2026-12-20T10:41:31+09:00",
+      "last_success_at": "2026-12-21T10:50:55+09:00",
+      "last_attempt_at": "2026-12-21T10:50:55+09:00",
       "collection_method": "rss",
       "error_message": "",
       "articles": [
@@ -392,7 +392,7 @@
           "title": "EU agencies call for sustained action on antimicrobial use and resistance",
           "url": "https://www.feedandadditive.com/eu-agencies-call-for-sustained-action-on-antimicrobial-use-and-resistance/",
           "published_date": "2026-12-18",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "The JIACRA V report reveals that antimicrobial consumption in food-producing animals across the EU/EEA countries analysed fell by 45% between 2015–2024. Average antibiotic consumption rose by around 6% in humans and animals between 2022–2024. The fifth Joint I",
           "category": "Feed Additives",
           "species": [
@@ -412,7 +412,7 @@
           "title": "Dog food with 26% cultivated meat enters European retail",
           "url": "https://www.feedandadditive.com/dog-food-with-26-cultivated-meat-enters-european-retail/",
           "published_date": "2026-12-17",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "FORZA10’s Coolty Meat, a nutritionally complete wet dog food containing 26% cultivated meat from BeneMeat, has entered European retail markets. Initial sales have begun in Spain and Portugal. FORZA10, a brand of the Nasta Pet Food Group, has begun European ret",
           "category": "Feed Additives",
           "species": [
@@ -434,7 +434,7 @@
           "title": "Alveo and Ridley to develop rapid Salmonella test for animal feed production",
           "url": "https://www.feedandadditive.com/alveo-and-ridley-to-develop-rapid-salmonella-test-for-animal-feed-production/",
           "published_date": "2026-12-17",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Alveo Technologies and Ridley Corporation are partnering to develop a molecular test for Salmonella in feed production. The diagnostic is intended to return results within an hour, on site. Alveo Technologies, a US-based developer of point-of-need molecular di",
           "category": "Disease / Biosecurity",
           "species": [
@@ -458,7 +458,7 @@
           "title": "CCPA unveils DALI to support more precise feed formulation",
           "url": "https://www.feedandadditive.com/ccpa-unveils-dali-to-support-more-precise-feed-formulation/",
           "published_date": "2026-12-17",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "CCPA Group’s new DALI platform centralises nutritional analysis data on raw materials, forage and finished products. It aims to help technical teams monitor quality variations and update nutritional matrices. CCPA Group has introduced DALI (Digital Analysis &",
           "category": "Feed Additives",
           "species": [
@@ -479,7 +479,7 @@
           "title": "Bühler and Ever After Foods develop modular cultivated food platform",
           "url": "https://www.feedandadditive.com/buhler-and-ever-after-foods-develop-modular-cultivated-food-platform/",
           "published_date": "2026-12-17",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Bühler and Ever After Foods have created a modular production platform for cultivated meat and seafood. The companies aim to address industrial scale-up challenges and reduce production costs. Swiss technology group Bühler and cultivated protein technology com",
           "category": "Market / Trade",
           "species": [
@@ -502,7 +502,7 @@
           "title": "Barentz launches new probiotic feed additive for poultry",
           "url": "https://www.feedandadditive.com/barentz-launches-new-probiotic-feed-additive-for-poultry/",
           "published_date": "2026-12-16",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Barentz has expanded its US feed additive portfolio with Bacentra™, a probiotic for poultry. It combines two Bacillus strains selected to support gut health, feed efficiency and broiler performance. Barentz Animal Nutrition has introduced Bacentra™, a new prob",
           "category": "Feed Additives",
           "species": [
@@ -517,8 +517,8 @@
             "nutrition",
             "probiotic",
             "additive",
-            "broiler",
-            "poultry"
+            "poultry",
+            "broiler"
           ],
           "why_it_matters": "feed efficiency, feed additive, gut health, nutrition 관련 첨가제 claim, 작용기전, 적용 축종, 경쟁제품 포지셔닝을 점검할 필요가 있습니다.",
           "collection_method": "rss"
@@ -529,7 +529,7 @@
           "title": "Multi X, Skretting and Veramaris partner on omega-3 supply",
           "url": "https://www.feedandadditive.com/multi-x-skretting-and-veramaris-partner-on-omega-3-supply/",
           "published_date": "2026-12-16",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Securing reliable access to EPA and DHA is a key challenge for salmon farming. Through a new partnership in Chile, Multi X, Skretting Chile and Veramaris aim to address this challenge by diversifying omega-3 sources through algae-derived ingredients. Multi X,",
           "category": "Feed Additives",
           "species": [
@@ -540,11 +540,11 @@
           "priority_score": 32,
           "keywords": [
             "additive",
-            "supply",
             "salmon",
+            "supply",
             "hen"
           ],
-          "why_it_matters": "additive, supply, salmon, hen 관련 첨가제 claim, 작용기전, 적용 축종, 경쟁제품 포지셔닝을 점검할 필요가 있습니다.",
+          "why_it_matters": "additive, salmon, supply, hen 관련 첨가제 claim, 작용기전, 적용 축종, 경쟁제품 포지셔닝을 점검할 필요가 있습니다.",
           "collection_method": "rss"
         },
         {
@@ -553,7 +553,7 @@
           "title": "Feed Forward secures patent for canola meal processing",
           "url": "https://www.feedandadditive.com/feed-forward-secures-patent-for-canola-meal-processing/",
           "published_date": "2026-12-15",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Feed Forward has received a European patent for a dry mechanical process that separates canola and rapeseed meal into two feed ingredients. The process produces a high-protein meal and a fibre-rich meal. Dutch company Feed Forward B.V. has announced that it wa",
           "category": "Feed Additives",
           "species": [
@@ -574,18 +574,18 @@
       "name": "The Pig Site",
       "source_url": "https://www.thepigsite.com/",
       "status": "success",
-      "last_success_at": "2026-12-20T10:41:31+09:00",
-      "last_attempt_at": "2026-12-20T10:41:31+09:00",
+      "last_success_at": "2026-12-21T10:50:55+09:00",
+      "last_attempt_at": "2026-12-21T10:50:55+09:00",
       "collection_method": "listing",
       "error_message": "",
       "articles": [
         {
-          "id": "the-pig-site-20261220-cbb7c2a56d",
+          "id": "the-pig-site-20261221-809ea8aadd",
           "source": "The Pig Site",
           "title": "South Korean vaccine firm targets ASF and FMD markets",
           "url": "https://www.thepigsite.com/news/2026/12/south-korean-vaccine-firm-targets-asf-and-fmd-markets",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "South Korean vaccine firm targets ASF and FMD markets",
           "category": "Disease / Biosecurity",
           "species": [
@@ -601,12 +601,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261220-d4a8bf96ce",
+          "id": "the-pig-site-20261221-9e9616f027",
           "source": "The Pig Site",
           "title": "African swine fever",
           "url": "https://www.thepigsite.com/disease-and-welfare-2/notifiable-diseases/african-swine-fever",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "African swine fever",
           "category": "Disease / Biosecurity",
           "species": [
@@ -622,12 +622,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261220-9802ff7b9b",
+          "id": "the-pig-site-20261221-919e224791",
           "source": "The Pig Site",
           "title": "Policy and regulation",
           "url": "https://www.thepigsite.com/policy-and-regulation",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Policy and regulation",
           "category": "Regulation",
           "species": [
@@ -643,12 +643,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261220-cd027f7f86",
+          "id": "the-pig-site-20261221-07888255fb",
           "source": "The Pig Site",
           "title": "Notifiable diseases",
           "url": "https://www.thepigsite.com/disease-and-welfare-2/notifiable-diseases",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Notifiable diseases",
           "category": "Disease / Biosecurity",
           "species": [
@@ -663,12 +663,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261220-f522e1072a",
+          "id": "the-pig-site-20261221-6110af6c4c",
           "source": "The Pig Site",
           "title": "Markets and economics",
           "url": "https://www.thepigsite.com/trends/markets-and-economics",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Markets and economics",
           "category": "Market / Trade",
           "species": [
@@ -683,12 +683,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261220-0c56ed12df",
+          "id": "the-pig-site-20261221-9d17f31f36",
           "source": "The Pig Site",
           "title": "Genetics & reproduction",
           "url": "https://www.thepigsite.com/genetics-and-reproduction-2",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Genetics & reproduction",
           "category": "Market / Trade",
           "species": [
@@ -703,12 +703,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261220-3e57dd00cf",
+          "id": "the-pig-site-20261221-e3e67ac5e1",
           "source": "The Pig Site",
           "title": "Research & innovation",
           "url": "https://www.thepigsite.com/research-and-innovation",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Research & innovation",
           "category": "Unclassified",
           "species": [
@@ -721,12 +721,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20261220-074ce7f519",
+          "id": "the-pig-site-20261221-0164251ccc",
           "source": "The Pig Site",
           "title": "EU farm prices fall in 2026, led by pigs and milk",
           "url": "https://www.thepigsite.com/news/2026/12/eu-farm-prices-fall-in-2026-led-by-pigs-and-milk",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "EU farm prices fall in 2026, led by pigs and milk",
           "category": "Market / Trade",
           "species": [
@@ -747,18 +747,18 @@
       "name": "The Poultry Site",
       "source_url": "https://www.thepoultrysite.com/",
       "status": "success",
-      "last_success_at": "2026-12-20T10:41:31+09:00",
-      "last_attempt_at": "2026-12-20T10:41:31+09:00",
+      "last_success_at": "2026-12-21T10:50:55+09:00",
+      "last_attempt_at": "2026-12-21T10:50:55+09:00",
       "collection_method": "listing",
       "error_message": "",
       "articles": [
         {
-          "id": "the-poultry-site-20261220-b65854cc22",
+          "id": "the-poultry-site-20261221-a19e5f6bdc",
           "source": "The Poultry Site",
           "title": "Policy and regulation",
           "url": "https://www.thepoultrysite.com/markets-policy-2/policy-and-regulation",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Policy and regulation",
           "category": "Regulation",
           "species": [
@@ -774,34 +774,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261220-107f595131",
-          "source": "The Poultry Site",
-          "title": "Global poultry production growth to slow in 2027 - Rabobank",
-          "url": "https://www.thepoultrysite.com/news/2026/12/global-poultry-production-growth-to-slow-in-2027-rabobank",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
-          "summary": "Global poultry production growth to slow in 2027 - Rabobank",
-          "category": "Regulation",
-          "species": [
-            "Poultry"
-          ],
-          "priority": "Low",
-          "priority_score": 35,
-          "keywords": [
-            "production",
-            "poultry",
-            "ban"
-          ],
-          "why_it_matters": "규제·품질·안전 관련 이슈이므로 제품 등록, 표시 claim, 원료 추적성, 고객 커뮤니케이션 리스크를 점검할 필요가 있습니다.",
-          "collection_method": "listing"
-        },
-        {
-          "id": "the-poultry-site-20261220-af498d1ee0",
+          "id": "the-poultry-site-20261221-231a191caf",
           "source": "The Poultry Site",
           "title": "Markets and economics",
           "url": "https://www.thepoultrysite.com/markets-policy-2/market-trends/markets-and-economics",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Markets and economics",
           "category": "Market / Trade",
           "species": [
@@ -816,12 +794,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261220-2026bc52fa",
+          "id": "the-poultry-site-20261221-cee8513efd",
           "source": "The Poultry Site",
           "title": "Genetics & breeding",
           "url": "https://www.thepoultrysite.com/genetics-breeding-2",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Genetics & breeding",
           "category": "Unclassified",
           "species": [
@@ -834,12 +812,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261220-d03614d39a",
+          "id": "the-poultry-site-20261221-ce815b99e1",
           "source": "The Poultry Site",
           "title": "Equipment & innovation",
           "url": "https://www.thepoultrysite.com/equipment-innovation",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Equipment & innovation",
           "category": "Unclassified",
           "species": [
@@ -852,12 +830,33 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261220-6d83a720a5",
+          "id": "the-poultry-site-20261221-b376826017",
+          "source": "The Poultry Site",
+          "title": "Bird flu rules widen Philippine chicken import sources",
+          "url": "https://www.thepoultrysite.com/news/2026/12/bird-flu-rules-widen-philippine-chicken-import-sources",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
+          "summary": "Bird flu rules widen Philippine chicken import sources",
+          "category": "Market / Trade",
+          "species": [
+            "Poultry"
+          ],
+          "priority": "Low",
+          "priority_score": 20,
+          "keywords": [
+            "chicken",
+            "import"
+          ],
+          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
+          "collection_method": "listing"
+        },
+        {
+          "id": "the-poultry-site-20261221-c2975755c8",
           "source": "The Poultry Site",
           "title": "EU farm prices fall in 2026, led by pigs and milk",
           "url": "https://www.thepoultrysite.com/news/2026/12/eu-farm-prices-fall-in-2026-led-by-pigs-and-milk",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "EU farm prices fall in 2026, led by pigs and milk",
           "category": "Market / Trade",
           "species": [
@@ -873,12 +872,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261220-a1871e2571",
+          "id": "the-poultry-site-20261221-65c5bd97a1",
           "source": "The Poultry Site",
           "title": "Brazilian chicken, pork and egg output set to keep growing",
           "url": "https://www.thepoultrysite.com/news/2026/12/brazilian-chicken-pork-and-egg-output-set-to-keep-growing",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Brazilian chicken, pork and egg output set to keep growing",
           "category": "Unclassified",
           "species": [
@@ -896,12 +895,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261220-80b5809bf7",
+          "id": "the-poultry-site-20261221-37b5ff9f00",
           "source": "The Poultry Site",
           "title": "Imports and Exports",
           "url": "https://www.thepoultrysite.com/markets-policy-2/imports-and-exports",
-          "published_date": "2026-12-20",
-          "collected_at": "2026-12-20T10:41:31+09:00",
+          "published_date": "2026-12-21",
+          "collected_at": "2026-12-21T10:50:55+09:00",
           "summary": "Imports and Exports",
           "category": "Market / Trade",
           "species": [
@@ -910,8 +909,8 @@
           "priority": "Low",
           "priority_score": 20,
           "keywords": [
-            "import",
-            "export"
+            "export",
+            "import"
           ],
           "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
           "collection_method": "listing"
