@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0.0",
   "meta": {
-    "data_generated_at": "2026-12-30T12:15:35+09:00",
+    "data_generated_at": "2026-12-31T12:25:33+09:00",
     "dashboard_version": "0.2.0-prototype",
     "timezone": "Asia/Seoul",
     "data_mode": "external_json_auto",
     "sources_checked": 5,
-    "sources_success": 4,
+    "sources_success": 5,
     "sources_failed": 0,
-    "sources_stale": 1,
-    "run_status": "partial"
+    "sources_stale": 0,
+    "run_status": "success"
   },
-  "last_updated": "2026-12-30 12:15 KST",
+  "last_updated": "2026-12-31 12:25 KST",
   "sources": [
     {
       "name": "Feed Strategy",
       "source_url": "https://www.feedstrategy.com/",
       "status": "success",
-      "last_success_at": "2026-12-30T12:15:35+09:00",
-      "last_attempt_at": "2026-12-30T12:15:35+09:00",
+      "last_success_at": "2026-12-31T12:25:33+09:00",
+      "last_attempt_at": "2026-12-31T12:25:33+09:00",
       "collection_method": "rss",
       "error_message": "",
       "articles": [
@@ -28,7 +28,7 @@
           "title": "Corn, soybean prices hold steady despite cooling demand",
           "url": "https://www.feedstrategy.com/business-markets/commodities/article/16582755/corn-prices-may-fall-as-global-demand-cools",
           "published_date": "2026-12-30",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Prices could fall in the months to come as demand continues to decline, Iowa State economist says.",
           "category": "Market / Trade",
           "species": [
@@ -51,7 +51,7 @@
           "title": "Study finds H5N1 is capable of infecting swine mammary gland",
           "url": "https://www.feedstrategy.com/animal-health-veterinary/livestock-poultry-diseases/pig-health-disease/article/16582241/h5n1-can-infect-swine-mammary-glands-new-study-finds",
           "published_date": "2026-12-24",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Infection with H5N1 caused minimal symptoms in swine, which could allow infections to spread undetected, researcher says.",
           "category": "Unclassified",
           "species": [
@@ -71,7 +71,7 @@
           "title": "New fermentation technique could cut cost of single-cell protein",
           "url": "https://www.feedstrategy.com/animal-feed-additives-ingredients/alternative-protein/article/16581243/new-fermentation-process-could-lower-singlecell-protein-costs-researchers",
           "published_date": "2026-12-12",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Though still in early stages of research, University of Queensland scientists hope the new technique will bring the cost of single-cell...",
           "category": "Animal Nutrition",
           "species": [
@@ -92,7 +92,7 @@
           "title": "AEB: Egg producers face rising feed, fuel costs",
           "url": "https://www.feedstrategy.com/business-markets/article/16580846/aeb-egg-producers-face-rising-feed-fuel-costs",
           "published_date": "2026-12-10",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Wholesale egg prices have grown since mid-November, but producers are paying more for feed, fuel and packaging than they did a...",
           "category": "Market / Trade",
           "species": [
@@ -114,7 +114,7 @@
           "title": "When is it worth paying for more detail from a Salmonella sample?",
           "url": "https://www.feedstrategy.com/animal-feed-additives-ingredients/article/16579630/when-is-it-worth-paying-for-more-detail-from-a-salmonella-sample",
           "published_date": "2026-12-02",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "A EuroTier biosecurity panel reveals how strain-level DNA fingerprinting can identify the source of recurring positives for poultry...",
           "category": "Disease / Biosecurity",
           "species": [
@@ -139,7 +139,7 @@
           "title": "Corn, soybean prices dip as USDA cuts demand expectations",
           "url": "https://www.feedstrategy.com/business-markets/commodities/article/16542340/corn-and-soybean-prices-drop-after-usda-cuts-demand",
           "published_date": "2026-11-24",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "USDA may have been overestimating demand for U.S. corn for several months, economist says.",
           "category": "Market / Trade",
           "species": [
@@ -162,7 +162,7 @@
           "title": "Automated truck receiving keeps grain moving when every minute counts",
           "url": "https://www.feedstrategy.com/feed-mill-of-the-future/automation/article/16542197/automated-truck-receiving-keeps-grain-moving-when-every-minute-counts",
           "published_date": "2026-11-20",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "From RFID check-in to unattended scales, automation helps grain elevators and feed mills handle peak-season traffic with fewer...",
           "category": "Unclassified",
           "species": [
@@ -182,7 +182,7 @@
           "title": "From automation to autonomy: What holds feed mills back?",
           "url": "https://www.feedstrategy.com/feed-mill-of-the-future/article/15834312/feed-mill-autonomy-technology-vs-real-barriers",
           "published_date": "2026-11-18",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Robots, digital twins and predictive maintenance are ready, but legacy infrastructure, unclear ROI and integration hurdles keep...",
           "category": "Unclassified",
           "species": [
@@ -200,18 +200,18 @@
       "name": "All About Feed",
       "source_url": "https://www.allaboutfeed.net/",
       "status": "success",
-      "last_success_at": "2026-12-30T12:15:35+09:00",
-      "last_attempt_at": "2026-12-30T12:15:35+09:00",
+      "last_success_at": "2026-12-31T12:25:33+09:00",
+      "last_attempt_at": "2026-12-31T12:25:33+09:00",
       "collection_method": "rss",
       "error_message": "",
       "articles": [
         {
-          "id": "all-about-feed-20261230-9c63069107",
+          "id": "all-about-feed-20261231-0ee637e5d5",
           "source": "All About Feed",
           "title": "Brazil’s alternative gut health solutions",
           "url": "https://www.foodagribusiness.world/feed/brazil-s-alternative-gut-health-solutions?utm_source=rss&utm_medium=feed&utm_campaign=feed",
-          "published_date": "2026-12-30",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Brazilian exporters have long used probiotics, prebiotics and acids; October 2026 bans are accelerating alternatives to antibiotic growth promoters.",
           "category": "Feed Additives",
           "species": [
@@ -230,12 +230,12 @@
           "collection_method": "rss"
         },
         {
-          "id": "all-about-feed-20261230-9040dc31b7",
+          "id": "all-about-feed-20261231-90c7f41119",
           "source": "All About Feed",
           "title": "Gut microbes shape livestock feed efficiency",
           "url": "https://www.foodagribusiness.world/feed/gut-microbes-shape-livestock-feed-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=feed",
-          "published_date": "2026-12-30",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Gut microbes shape how livestock use feed. Understanding their role could improve feeding strategies, but practical benefits still need validation.",
           "category": "Animal Nutrition",
           "species": [
@@ -250,12 +250,12 @@
           "collection_method": "rss"
         },
         {
-          "id": "all-about-feed-20261230-1246f8b333",
+          "id": "all-about-feed-20261231-3a107aa0d7",
           "source": "All About Feed",
           "title": "Gut health in poultry: Timing matters more than ever",
           "url": "https://www.foodagribusiness.world/feed/gut-health-in-poultry-timing-matters-more-than-ever?utm_source=rss&utm_medium=feed&utm_campaign=feed",
-          "published_date": "2026-12-30",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Kaesler Nutrition explains how targeted drinking-water supplementation can support poultry gut health at different stages of production.",
           "category": "Animal Nutrition",
           "species": [
@@ -264,8 +264,8 @@
           "priority": "Medium",
           "priority_score": 48,
           "keywords": [
-            "gut health",
             "production",
+            "gut health",
             "nutrition",
             "poultry"
           ],
@@ -273,12 +273,12 @@
           "collection_method": "rss"
         },
         {
-          "id": "all-about-feed-20261230-e8fbdd7f3c",
+          "id": "all-about-feed-20261231-4a1e08b68b",
           "source": "All About Feed",
           "title": "Vitamin markets await direction ahead of western and Chinese new year",
           "url": "https://www.foodagribusiness.world/feed/vitamin-markets-await-direction-ahead-of-western-and-chinese-new-year?utm_source=rss&utm_medium=feed&utm_campaign=feed",
-          "published_date": "2026-12-30",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Vitamin markets remain subdued: buyers are cautious, Q4 is largely covered and suppliers are testing increases as the market awaits direction.",
           "category": "Animal Nutrition",
           "species": [
@@ -294,12 +294,12 @@
           "collection_method": "rss"
         },
         {
-          "id": "all-about-feed-20261230-47e22a681c",
+          "id": "all-about-feed-20261231-5d1138b934",
           "source": "All About Feed",
           "title": "Amino acid markets steady as buyers look ahead to 2027",
           "url": "https://www.foodagribusiness.world/feed/amino-acid-markets-steady-as-buyers-look-ahead-to-2027?utm_source=rss&utm_medium=feed&utm_campaign=feed",
-          "published_date": "2026-12-30",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "With Q4 and Q1 volumes largely secured, amino acid markets are quiet and prices stable amid ample supply and potential trade measures.",
           "category": "Market / Trade",
           "species": [
@@ -311,19 +311,19 @@
             "amino acid",
             "market",
             "supply",
-            "trade",
-            "price"
+            "price",
+            "trade"
           ],
           "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
           "collection_method": "rss"
         },
         {
-          "id": "all-about-feed-20261230-e5acae2096",
+          "id": "all-about-feed-20261231-513998a77d",
           "source": "All About Feed",
           "title": "Soy deserves a more accurate nutrition label",
           "url": "https://www.foodagribusiness.world/feed/soy-deserves-a-more-accurate-nutrition-label?utm_source=rss&utm_medium=feed&utm_campaign=feed",
-          "published_date": "2026-12-30",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Soybean trade relies on limited data and outdated analysis. The U.S. sector is changing this, adding value beyond crude protein.",
           "category": "Animal Nutrition",
           "species": [
@@ -341,12 +341,12 @@
           "collection_method": "rss"
         },
         {
-          "id": "all-about-feed-20261230-c408cea984",
+          "id": "all-about-feed-20261231-6d7702d6d3",
           "source": "All About Feed",
           "title": "Orffa: Feeding 10 billion people by 2050",
           "url": "https://www.foodagribusiness.world/feed/orffa-feeding-10-billion-people-by-2050-eurotier-2026?utm_source=rss&utm_medium=feed&utm_campaign=feed",
-          "published_date": "2026-12-30",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Orffa talks about science-driven approaches to animal nutrition and how the company turns market challenges into practical solutions.",
           "category": "Animal Nutrition",
           "species": [
@@ -362,12 +362,12 @@
           "collection_method": "rss"
         },
         {
-          "id": "all-about-feed-20261230-0f9aa44e3f",
+          "id": "all-about-feed-20261231-b92bf62567",
           "source": "All About Feed",
           "title": "Using data to strengthen Salmonella control",
           "url": "https://www.foodagribusiness.world/feed/using-data-to-strengthen-salmonella-control?utm_source=rss&utm_medium=feed&utm_campaign=feed",
-          "published_date": "2026-12-30",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Jean-Michel Nebout urged poultry and feed producers to use data to pinpoint Salmonella risks and target interventions at FeedTechnoVision.",
           "category": "Disease / Biosecurity",
           "species": [
@@ -391,18 +391,39 @@
       "name": "Feed & Additive Magazine",
       "source_url": "https://www.feedandadditive.com/",
       "status": "success",
-      "last_success_at": "2026-12-30T12:15:35+09:00",
-      "last_attempt_at": "2026-12-30T12:15:35+09:00",
+      "last_success_at": "2026-12-31T12:25:33+09:00",
+      "last_attempt_at": "2026-12-31T12:25:33+09:00",
       "collection_method": "rss",
       "error_message": "",
       "articles": [
+        {
+          "id": "feed-additive-magazine-20261230-d6a7a415a1",
+          "source": "Feed & Additive Magazine",
+          "title": "Purina expands support for veterinary nutrition education",
+          "url": "https://www.feedandadditive.com/purina-expands-support-for-veterinary-nutrition-education/",
+          "published_date": "2026-12-30",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "Purina is expanding its investment in veterinary education in the US, with new academic initiatives covering companion animal nutrition, clinical training, dermatology research and student wellbeing. Nestlé Purina PetCare has announced donations to the Univers",
+          "category": "Feed Additives",
+          "species": [
+            "Multi-species"
+          ],
+          "priority": "Low",
+          "priority_score": 32,
+          "keywords": [
+            "nutrition",
+            "additive"
+          ],
+          "why_it_matters": "nutrition, additive 관련 첨가제 claim, 작용기전, 적용 축종, 경쟁제품 포지셔닝을 점검할 필요가 있습니다.",
+          "collection_method": "rss"
+        },
         {
           "id": "feed-additive-magazine-20261229-a656a27a81",
           "source": "Feed & Additive Magazine",
           "title": "USDA warns EUDR could disrupt US soy exports",
           "url": "https://www.feedandadditive.com/usda-warns-eudr-could-disrupt-us-soy-exports/",
           "published_date": "2026-12-29",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "A USDA report identifies $3.2 billion in annual US soybean and soy product exports to the EU as exposed to its deforestation regulation. The department calls for a risk-based approach. In an investigative report, the US Department of Agriculture (USDA) has war",
           "category": "Market / Trade",
           "species": [
@@ -425,7 +446,7 @@
           "title": "APEC to showcase custom feed equipment at IPPE 2027",
           "url": "https://www.feedandadditive.com/apec-to-showcase-custom-feed-equipment-at-ippe-2027/",
           "published_date": "2026-12-29",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "APEC will present micro-ingredient batching, bulk bag unloading and liquid coating equipment at IPPE 2027. The systems are designed for feed manufacturers and pet food producers. Automated Process Equipment Corporation (APEC), a manufacturer of custom automate",
           "category": "Feed Additives",
           "species": [
@@ -446,7 +467,7 @@
           "title": "Hendrix Genetics appoints Soledad Francke as Chile general manager",
           "url": "https://www.feedandadditive.com/hendrix-genetics-appoints-soledad-francke-as-chile-general-manager/",
           "published_date": "2026-12-29",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Soledad Francke will take charge of Hendrix Genetics’ salmon operations in Chile on 1 January 2027. She brings more than 20 years of experience in aquaculture and biotechnology. Hendrix Genetics has announced the appointment of Soledad Francke as General Manag",
           "category": "Feed Additives",
           "species": [
@@ -470,7 +491,7 @@
           "title": "US agricultural groups back Beth Bechdol for FAO Director-General",
           "url": "https://www.feedandadditive.com/us-agricultural-groups-back-beth-bechdol-for-fao-director-general/",
           "published_date": "2026-12-28",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Thirty-two US agricultural organisations have welcomed Beth Bechdol’s selection as the US candidate for FAO Director-General. The groups see an opportunity to advance science-based policies, institutional reform and agricultural innovation. The American Feed I",
           "category": "Feed Additives",
           "species": [
@@ -491,7 +512,7 @@
           "title": "Margrethe Vestager joins Aerbio’s board",
           "url": "https://www.feedandadditive.com/margrethe-vestager-joins-aerbios-board/",
           "published_date": "2026-12-28",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Former EU Commissioner Margrethe Vestager is joining the board of Danish biotech company Aerbio. The company has developed a fermentation process to produce protein from CO₂ and hydrogen for use in animal feed. Danish biotech company Aerbio has announced the a",
           "category": "Feed Additives",
           "species": [
@@ -512,7 +533,7 @@
           "title": "Breeding feed-efficient dairy cows could yield up to $136 million",
           "url": "https://www.feedandadditive.com/breeding-feed-efficient-dairy-cows-could-yield-up-to-136-million/",
           "published_date": "2026-12-25",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Genetic selection may help dairy producers maintain milk production while reducing feed use. An FFAR-commissioned evaluation has assessed the economic potential of this approach for the US dairy sector through 2032. The Foundation for Food & Agriculture Resear",
           "category": "Feed Additives",
           "species": [
@@ -537,7 +558,7 @@
           "title": "How much fishmeal can black soldier fly larvae meal replace?",
           "url": "https://www.feedandadditive.com/how-much-fishmeal-can-black-soldier-fly-larvae-meal-replace/",
           "published_date": "2026-12-25",
-          "collected_at": "2026-12-30T12:15:35+09:00",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "References 1. Caruso, D., Devic, E., Subamia, I. W., Talamond, P., & Baras, E. (2014). Technical handbook of domestication and production of diptera black soldier fly (BSF) Hermetia illucens, Stratiomyidae. IRD Éditions, Marseille. 2. Dîrvariu, L., Barbacariu,",
           "category": "Feed Additives",
           "species": [
@@ -553,33 +574,6 @@
           ],
           "why_it_matters": "aquaculture, production, additive, fish 관련 첨가제 claim, 작용기전, 적용 축종, 경쟁제품 포지셔닝을 점검할 필요가 있습니다.",
           "collection_method": "rss"
-        },
-        {
-          "id": "feed-additive-magazine-20261224-dae1b636e3",
-          "source": "Feed & Additive Magazine",
-          "title": "Brazil grants full approval for methane-reducing feed additive",
-          "url": "https://www.feedandadditive.com/brazil-grants-full-approval-for-methane-reducing-feed-additive/",
-          "published_date": "2026-12-24",
-          "collected_at": "2026-12-30T12:15:35+09:00",
-          "summary": "Following full regulatory approval, Rumin8 plans to begin commercial production and sales in Brazil in 2027. CEO David Messina described the market opportunity as “significant and exciting”. Rumin8 has announced that the granule formulation of its methane-redu",
-          "category": "Market / Trade",
-          "species": [
-            "Ruminant"
-          ],
-          "priority": "Medium",
-          "priority_score": 64,
-          "keywords": [
-            "feed additive",
-            "production",
-            "approval",
-            "additive",
-            "methane",
-            "market",
-            "cattle",
-            "supply"
-          ],
-          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
-          "collection_method": "rss"
         }
       ]
     },
@@ -587,129 +581,139 @@
       "name": "The Pig Site",
       "source_url": "https://www.thepigsite.com/",
       "status": "success",
-      "last_success_at": "2026-12-30T12:15:35+09:00",
-      "last_attempt_at": "2026-12-30T12:15:35+09:00",
-      "collection_method": "google_news_rss_fallback",
+      "last_success_at": "2026-12-31T12:25:33+09:00",
+      "last_attempt_at": "2026-12-31T12:25:33+09:00",
+      "collection_method": "listing",
       "error_message": "",
       "articles": [
         {
-          "id": "the-pig-site-20261005-8b20c85e7e",
+          "id": "the-pig-site-20261231-5ebfb026ba",
           "source": "The Pig Site",
-          "title": "EU pig slaughter set to rise in 2026 on strong 2025 returns - The Pig Site",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTRMcTBjekVmTmcwWUR6dWt1RGxqQlNHQjFZTXR1X3MtVF9yNEhSR0VoY0kySUtuMDdEaUgwLVNiT3pPN050dmcyWUM0YjNHSHlWdkJ3QVpQS013bng3UU5GZS1PSmdrMnM3N09feXVldmpfbE9CN243bUNzTTNVaXBGUF81Q2lFOGdwX3lrZUpkUDE4UW9kaTNyaFlfYmNn?oc=5",
-          "published_date": "2026-10-05",
-          "collected_at": "2026-12-30T12:15:35+09:00",
-          "summary": "EU pig slaughter set to rise in 2026 on strong 2025 returns The Pig Site",
-          "category": "Unclassified",
-          "species": [
-            "Swine"
-          ],
-          "priority": "Low",
-          "priority_score": 20,
-          "keywords": [
-            "pig"
-          ],
-          "why_it_matters": "PM 관점에서 제품 적용 가능성, 고객 영향도, 기술마케팅 활용 가능성을 추가 검토할 필요가 있습니다.",
-          "collection_method": "google_news_rss_fallback"
-        },
-        {
-          "id": "the-pig-site-20260908-595b71f488",
-          "source": "The Pig Site",
-          "title": "Brazil's pork production set to peak in Q3 2026 - The Pig Site",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON3JtWnBBWjZrczkyc2xnUGhOVXVMR0ZMR0hwSkJ3bEJkMDhhLW1QRDBsMWN3NTVMYktjUnFxMzRhVUdsbWhEUUl1V3lwS0lRZXZJU3ZnU2ZoUVdOdTdITHVBRkZRb1pzX2oxMlpQV25iQk5CMHJoeUNwRHpSQlp5QUFURFRNX3lMeWVqVVVnVQ?oc=5",
-          "published_date": "2026-09-08",
-          "collected_at": "2026-12-30T12:15:35+09:00",
-          "summary": "Brazil's pork production set to peak in Q3 2026 The Pig Site",
-          "category": "Market / Trade",
-          "species": [
-            "Swine"
-          ],
-          "priority": "Low",
-          "priority_score": 20,
-          "keywords": [
-            "production",
-            "pork",
-            "pig"
-          ],
-          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
-          "collection_method": "google_news_rss_fallback"
-        },
-        {
-          "id": "the-pig-site-20260605-f0f481933d",
-          "source": "The Pig Site",
-          "title": "Hungary culls 3,000 pigs as African swine fever hits - The Pig Site",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUzNhNnRSdWY2aU5RSzBubG4wSzVJYVNtX0NyZWpwcGhWSVNPLTE2cnZ5SmZpQ2cya196YVJmM0xLb1dzUzhFRU5PWER5aXRfVU1kUlBnM0lrZnRjSURzZl9teGs0al9wRmtiNXYtekZoR3FsaFRUTnlVc2xocUxabndZc0lDU01KSEtfMnQ3b0RWTnoyLWpB?oc=5",
-          "published_date": "2026-06-05",
-          "collected_at": "2026-12-30T12:15:35+09:00",
-          "summary": "Hungary culls 3,000 pigs as African swine fever hits The Pig Site",
-          "category": "Disease / Biosecurity",
-          "species": [
-            "Swine"
-          ],
-          "priority": "Medium",
-          "priority_score": 70,
-          "keywords": [
-            "african swine fever",
-            "swine",
-            "pig"
-          ],
-          "why_it_matters": "Swine 질병·방역 이슈로 생산성 저하, 면역, 장건강, 사료섭취 유지 관련 제품 메시지를 검토할 필요가 있습니다.",
-          "collection_method": "google_news_rss_fallback"
-        },
-        {
-          "id": "the-pig-site-20260525-b1a0b7f56e",
-          "source": "The Pig Site",
-          "title": "Philippines to allow Spanish pork imports despite ASF - The Pig Site",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkxnM2pXX2xvYWNIbHpWcFk5TDJvU3BZUzViYnpPdjN4WUFlUnJ0LVBfQmlfZGlTdmJDR3NLYi1FVjh1WDl4cmwyZHhJUl9pUmVGSDk1eWFFbUhmOWpua0JGWW9qcEtlekQ4LTlWNjhZMW81Wm4wMkl0U1Q1MGxIeEVXWG9EVC0tR3ZJZFhfWlE2ZUFJWVM3aw?oc=5",
-          "published_date": "2026-05-25",
-          "collected_at": "2026-12-30T12:15:35+09:00",
-          "summary": "Philippines to allow Spanish pork imports despite ASF The Pig Site",
-          "category": "Disease / Biosecurity",
-          "species": [
-            "Swine"
-          ],
-          "priority": "Medium",
-          "priority_score": 70,
-          "keywords": [
-            "import",
-            "pork",
-            "pig",
-            "asf"
-          ],
-          "why_it_matters": "Swine 질병·방역 이슈로 생산성 저하, 면역, 장건강, 사료섭취 유지 관련 제품 메시지를 검토할 필요가 있습니다.",
-          "collection_method": "google_news_rss_fallback"
-        },
-        {
-          "id": "the-pig-site-20260520-27c92caa17",
-          "source": "The Pig Site",
-          "title": "China bans Philippine pork over swine fever - The Pig Site",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOE9xbUNfdWN6QUNHS3RwNnJSd3Q4MjN0U1NVclQ1Zmlyc2JPZjV3Y2J5bnhtRndoSjJYQnBjdUZNUC12R3pfN3ppMkZjLUZoZXZBb2d2Um14VUV2Tm1pY0xUN1ZBaW0xRnd5Y0JfSlFDUlk2eVY3TVI0R2xqUWFtS0VsMDh6amN2TEh3?oc=5",
-          "published_date": "2026-05-20",
-          "collected_at": "2026-12-30T12:15:35+09:00",
-          "summary": "China bans Philippine pork over swine fever The Pig Site",
+          "title": "Policy and regulation",
+          "url": "https://www.thepigsite.com/policy-and-regulation",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "Policy and regulation",
           "category": "Regulation",
           "species": [
-            "Swine"
+            "Multi-species"
           ],
-          "priority": "Low",
-          "priority_score": 35,
+          "priority": "Medium",
+          "priority_score": 53,
           "keywords": [
-            "swine",
-            "pork",
-            "pig",
-            "ban"
+            "regulation",
+            "policy"
           ],
           "why_it_matters": "규제·품질·안전 관련 이슈이므로 제품 등록, 표시 claim, 원료 추적성, 고객 커뮤니케이션 리스크를 점검할 필요가 있습니다.",
-          "collection_method": "google_news_rss_fallback"
+          "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20260515-3deca543b0",
+          "id": "the-pig-site-20261231-269b36574e",
           "source": "The Pig Site",
-          "title": "Mexico halts some US pork imports over pseudorabies virus - The Pig Site",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbVR2OGlJR253Ylh0TzFBc19tMWU0QVl5dUs2MzExc3RGZHNiOHJLMm82Nkd5S0ZZejhTdm5Cb2laeWFIajBPUzJLVDZDWnJwN2Z5dV96elZzazZOS2p1NmUzTENzakxJdlZZVFNId0cwOHdTSEJJY3daLU0zY29tQUxEU3dxektCMG1NSkc2M0dKRjlCQnE1ZWJPUkpXdw?oc=5",
-          "published_date": "2026-05-15",
-          "collected_at": "2026-12-30T12:15:35+09:00",
-          "summary": "Mexico halts some US pork imports over pseudorabies virus The Pig Site",
+          "title": "US soybeans rally as Chinese demand tempers fears of trade tensions",
+          "url": "https://www.thepigsite.com/news/2026/12/us-soybeans-rally-as-chinese-demand-tempers-fears-of-trade-tensions",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "US soybeans rally as Chinese demand tempers fears of trade tensions",
+          "category": "Market / Trade",
+          "species": [
+            "Multi-species"
+          ],
+          "priority": "Low",
+          "priority_score": 28,
+          "keywords": [
+            "soybean",
+            "demand",
+            "trade"
+          ],
+          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
+          "collection_method": "listing"
+        },
+        {
+          "id": "the-pig-site-20261231-1706401824",
+          "source": "The Pig Site",
+          "title": "Genetics & reproduction",
+          "url": "https://www.thepigsite.com/genetics-and-reproduction-2",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "Genetics & reproduction",
+          "category": "Market / Trade",
+          "species": [
+            "Multi-species"
+          ],
+          "priority": "Low",
+          "priority_score": 20,
+          "keywords": [
+            "production"
+          ],
+          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
+          "collection_method": "listing"
+        },
+        {
+          "id": "the-pig-site-20261231-692a4172a1",
+          "source": "The Pig Site",
+          "title": "Research & innovation",
+          "url": "https://www.thepigsite.com/research-and-innovation",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "Research & innovation",
+          "category": "Unclassified",
+          "species": [
+            "Multi-species"
+          ],
+          "priority": "Low",
+          "priority_score": 20,
+          "keywords": [],
+          "why_it_matters": "PM 관점에서 제품 적용 가능성, 고객 영향도, 기술마케팅 활용 가능성을 추가 검토할 필요가 있습니다.",
+          "collection_method": "listing"
+        },
+        {
+          "id": "the-pig-site-20261231-f5c8f8e778",
+          "source": "The Pig Site",
+          "title": "EU wheat higher as Chicago bounces and euro slips",
+          "url": "https://www.thepigsite.com/news/2026/12/eu-wheat-higher-as-chicago-bounces-and-euro-slips",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "EU wheat higher as Chicago bounces and euro slips",
+          "category": "Unclassified",
+          "species": [
+            "Multi-species"
+          ],
+          "priority": "Low",
+          "priority_score": 20,
+          "keywords": [],
+          "why_it_matters": "PM 관점에서 제품 적용 가능성, 고객 영향도, 기술마케팅 활용 가능성을 추가 검토할 필요가 있습니다.",
+          "collection_method": "listing"
+        },
+        {
+          "id": "the-pig-site-20261231-a56db04063",
+          "source": "The Pig Site",
+          "title": "Imports and Exports",
+          "url": "https://www.thepigsite.com/markets-2/imports-and-exports",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "Imports and Exports",
+          "category": "Market / Trade",
+          "species": [
+            "Multi-species"
+          ],
+          "priority": "Low",
+          "priority_score": 20,
+          "keywords": [
+            "export",
+            "import"
+          ],
+          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
+          "collection_method": "listing"
+        },
+        {
+          "id": "the-pig-site-20261231-f1f19ea6d7",
+          "source": "The Pig Site",
+          "title": "US pork exports to Mexico fall short of last year",
+          "url": "https://www.thepigsite.com/news/2026/12/us-pork-exports-to-mexico-fall-short-of-last-year",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "US pork exports to Mexico fall short of last year",
           "category": "Market / Trade",
           "species": [
             "Swine"
@@ -717,74 +721,72 @@
           "priority": "Low",
           "priority_score": 20,
           "keywords": [
-            "import",
-            "pork",
-            "pig"
+            "export",
+            "pork"
           ],
           "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
-          "collection_method": "google_news_rss_fallback"
+          "collection_method": "listing"
         },
         {
-          "id": "the-pig-site-20260302-0e32320bc1",
+          "id": "the-pig-site-20261231-fc6422b394",
           "source": "The Pig Site",
-          "title": "Spain reports possible human swine flu case to WHO - The Pig Site",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdlJRemwxWXhRUVFlZ1c4M1d4ZHpPYUF1V0xEZ3dDSGU3aklJdFJ0SEVpcHRadDBSM0JDdVdYS0Eyci1HNjUzUVY2RnVycDFQNjlpZHdYdFR5dFI4WnBCR25wVHJUbmdZNGhjUDRVYVVFZnZOZzhmWVNqVFRpWTloVHE3RDFVVTh1UEFmcmp0c2tSVXBP?oc=5",
-          "published_date": "2026-03-02",
-          "collected_at": "2026-12-30T12:15:35+09:00",
-          "summary": "Spain reports possible human swine flu case to WHO The Pig Site",
-          "category": "Unclassified",
+          "title": "US soybean futures fall on China demand worries",
+          "url": "https://www.thepigsite.com/news/2026/12/us-soybean-futures-fall-on-china-demand-worries",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "US soybean futures fall on China demand worries",
+          "category": "Market / Trade",
           "species": [
-            "Swine"
+            "Multi-species"
           ],
           "priority": "Low",
           "priority_score": 20,
           "keywords": [
-            "swine",
-            "pig"
+            "soybean",
+            "demand"
           ],
-          "why_it_matters": "PM 관점에서 제품 적용 가능성, 고객 영향도, 기술마케팅 활용 가능성을 추가 검토할 필요가 있습니다.",
-          "collection_method": "google_news_rss_fallback"
-        },
-        {
-          "id": "the-pig-site-20260224-266a64fec3",
-          "source": "The Pig Site",
-          "title": "USDA clarifies pork travel rules amid ASF concerns - The Pig Site",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaktRck1HeUxvNk5HdGY4TmdCbmZRMFU2dUpyMmpTQklzdXhSVVphdzlwQlpnVzVQQzdTWUk0NnFOMmxJSXJzcWxOTGE5bzlBZVZLVWV2SE5MS1JSUlNNUk1fUUhpR3ZqY2hjeklEUDBTd3l0SmNHbUtUMDNSOWZwQksxSFVuMTFFM2JDQTBUTXFDTzlD?oc=5",
-          "published_date": "2026-02-24",
-          "collected_at": "2026-12-30T12:15:35+09:00",
-          "summary": "USDA clarifies pork travel rules amid ASF concerns The Pig Site",
-          "category": "Disease / Biosecurity",
-          "species": [
-            "Swine"
-          ],
-          "priority": "Medium",
-          "priority_score": 70,
-          "keywords": [
-            "pork",
-            "pig",
-            "asf"
-          ],
-          "why_it_matters": "Swine 질병·방역 이슈로 생산성 저하, 면역, 장건강, 사료섭취 유지 관련 제품 메시지를 검토할 필요가 있습니다.",
-          "collection_method": "google_news_rss_fallback"
+          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
+          "collection_method": "listing"
         }
       ]
     },
     {
       "name": "The Poultry Site",
       "source_url": "https://www.thepoultrysite.com/",
-      "status": "stale",
-      "last_success_at": "2026-12-29T13:33:45+09:00",
-      "last_attempt_at": "2026-12-30T12:15:35+09:00",
-      "collection_method": "previous_json_fallback",
-      "error_message": "rss failed | https://www.thepoultrysite.com/rss: 502 Server Error: Bad Gateway for url: https://www.thepoultrysite.com/rss | https://www.thepoultrysite.com/rss/news: 502 Server Error: Bad Gateway for url: https://www.thepoultrysite.com/rss/news | listing failed | https://www.thepoultrysite.com/latest?section=news: 502 Server Error: Bad Gateway for url: https://www.thepoultrysite.com/latest?section=news | https://www.thepoultrysite.com/news: 502 Server Error: Bad Gateway for url: https://www.thepoultrysite.com/news | google_news_rss_fallback failed: no relevant entries",
+      "status": "success",
+      "last_success_at": "2026-12-31T12:25:33+09:00",
+      "last_attempt_at": "2026-12-31T12:25:33+09:00",
+      "collection_method": "listing",
+      "error_message": "",
       "articles": [
         {
-          "id": "the-poultry-site-20261229-e9f274570f",
+          "id": "the-poultry-site-20261231-87f2508323",
+          "source": "The Poultry Site",
+          "title": "France loses bird flu-free status with new layer farm outbreak",
+          "url": "https://www.thepoultrysite.com/news/2026/12/france-loses-bird-flu-free-status-with-new-layer-farm-outbreak",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "France loses bird flu-free status with new layer farm outbreak",
+          "category": "Disease / Biosecurity",
+          "species": [
+            "Poultry"
+          ],
+          "priority": "Medium",
+          "priority_score": 60,
+          "keywords": [
+            "outbreak",
+            "layer"
+          ],
+          "why_it_matters": "Poultry 질병·방역 이슈로 생산성 저하, 면역, 장건강, 사료섭취 유지 관련 제품 메시지를 검토할 필요가 있습니다.",
+          "collection_method": "listing"
+        },
+        {
+          "id": "the-poultry-site-20261231-2de8a1baab",
           "source": "The Poultry Site",
           "title": "Eggs lead Salmonella outbreaks in the EU",
           "url": "https://www.thepoultrysite.com/news/2026/12/eggs-lead-salmonella-outbreaks-in-the-eu",
-          "published_date": "2026-12-29",
-          "collected_at": "2026-12-29T13:33:45+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Eggs lead Salmonella outbreaks in the EU",
           "category": "Disease / Biosecurity",
           "species": [
@@ -803,54 +805,77 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261229-014e5f31e4",
+          "id": "the-poultry-site-20261231-4f595bfdf5",
           "source": "The Poultry Site",
-          "title": "Policy and regulation",
-          "url": "https://www.thepoultrysite.com/markets-policy-2/policy-and-regulation",
-          "published_date": "2026-12-29",
-          "collected_at": "2026-12-29T13:33:45+09:00",
-          "summary": "Policy and regulation",
-          "category": "Regulation",
+          "title": "Markets and economics",
+          "url": "https://www.thepoultrysite.com/markets-policy-2/market-trends/markets-and-economics",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "Markets and economics",
+          "category": "Market / Trade",
           "species": [
             "Multi-species"
           ],
-          "priority": "Medium",
-          "priority_score": 53,
+          "priority": "Low",
+          "priority_score": 28,
           "keywords": [
-            "regulation",
-            "policy"
+            "market"
           ],
-          "why_it_matters": "규제·품질·안전 관련 이슈이므로 제품 등록, 표시 claim, 원료 추적성, 고객 커뮤니케이션 리스크를 점검할 필요가 있습니다.",
+          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261229-0c8ba32488",
+          "id": "the-poultry-site-20261231-5a672f513b",
           "source": "The Poultry Site",
-          "title": "Global poultry output growth set to slow in 2027 - Rabobank",
-          "url": "https://www.thepoultrysite.com/news/2026/12/global-poultry-output-growth-set-to-slow-in-2027-rabobank",
-          "published_date": "2026-12-29",
-          "collected_at": "2026-12-29T13:33:45+09:00",
-          "summary": "Global poultry output growth set to slow in 2027 - Rabobank",
-          "category": "Regulation",
+          "title": "US soybeans rally as Chinese demand tempers fears of trade tensions",
+          "url": "https://www.thepoultrysite.com/news/2026/12/us-soybeans-rally-as-chinese-demand-tempers-fears-of-trade-tensions",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "US soybeans rally as Chinese demand tempers fears of trade tensions",
+          "category": "Market / Trade",
+          "species": [
+            "Multi-species"
+          ],
+          "priority": "Low",
+          "priority_score": 28,
+          "keywords": [
+            "soybean",
+            "demand",
+            "trade"
+          ],
+          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
+          "collection_method": "listing"
+        },
+        {
+          "id": "the-poultry-site-20261231-41e1a25ae7",
+          "source": "The Poultry Site",
+          "title": "Brazil starts process for trade response to EU's ban on poultry imports",
+          "url": "https://www.thepoultrysite.com/news/2026/12/brazil-starts-process-for-trade-response-to-eus-ban-on-poultry-imports",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "Brazil starts process for trade response to EU's ban on poultry imports",
+          "category": "Market / Trade",
           "species": [
             "Poultry"
           ],
           "priority": "Low",
-          "priority_score": 35,
+          "priority_score": 28,
           "keywords": [
             "poultry",
+            "import",
+            "trade",
             "ban"
           ],
-          "why_it_matters": "규제·품질·안전 관련 이슈이므로 제품 등록, 표시 claim, 원료 추적성, 고객 커뮤니케이션 리스크를 점검할 필요가 있습니다.",
+          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261229-6b64151805",
+          "id": "the-poultry-site-20261231-368213c563",
           "source": "The Poultry Site",
           "title": "Genetics & breeding",
           "url": "https://www.thepoultrysite.com/genetics-breeding-2",
-          "published_date": "2026-12-29",
-          "collected_at": "2026-12-29T13:33:45+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Genetics & breeding",
           "category": "Unclassified",
           "species": [
@@ -863,12 +888,12 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261229-f3a58bcd3c",
+          "id": "the-poultry-site-20261231-8740068afa",
           "source": "The Poultry Site",
           "title": "Equipment & innovation",
           "url": "https://www.thepoultrysite.com/equipment-innovation",
-          "published_date": "2026-12-29",
-          "collected_at": "2026-12-29T13:33:45+09:00",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
           "summary": "Equipment & innovation",
           "category": "Unclassified",
           "species": [
@@ -881,52 +906,13 @@
           "collection_method": "listing"
         },
         {
-          "id": "the-poultry-site-20261229-aafb85486e",
+          "id": "the-poultry-site-20261231-49712e35f5",
           "source": "The Poultry Site",
-          "title": "US soybean futures fall on China demand worries",
-          "url": "https://www.thepoultrysite.com/news/2026/12/us-soybean-futures-fall-on-china-demand-worries",
-          "published_date": "2026-12-29",
-          "collected_at": "2026-12-29T13:33:45+09:00",
-          "summary": "US soybean futures fall on China demand worries",
-          "category": "Market / Trade",
-          "species": [
-            "Multi-species"
-          ],
-          "priority": "Low",
-          "priority_score": 20,
-          "keywords": [
-            "soybean",
-            "demand"
-          ],
-          "why_it_matters": "원료 가격, 수급, 수출입 변화가 고객사의 원가 관리와 생산성 개선 니즈로 이어질 수 있습니다.",
-          "collection_method": "listing"
-        },
-        {
-          "id": "the-poultry-site-20261229-73eec31651",
-          "source": "The Poultry Site",
-          "title": "Pilgrim's Europe redistributes surplus food",
-          "url": "https://www.thepoultrysite.com/news/2026/12/pilgrims-europe-redistributes-surplus-food",
-          "published_date": "2026-12-29",
-          "collected_at": "2026-12-29T13:33:45+09:00",
-          "summary": "Pilgrim's Europe redistributes surplus food",
-          "category": "Unclassified",
-          "species": [
-            "Multi-species"
-          ],
-          "priority": "Low",
-          "priority_score": 20,
-          "keywords": [],
-          "why_it_matters": "PM 관점에서 제품 적용 가능성, 고객 영향도, 기술마케팅 활용 가능성을 추가 검토할 필요가 있습니다.",
-          "collection_method": "listing"
-        },
-        {
-          "id": "the-poultry-site-20261229-56b5a38707",
-          "source": "The Poultry Site",
-          "title": "Product quality and safety",
-          "url": "https://www.thepoultrysite.com/processing/product-quality-and-safety",
-          "published_date": "2026-12-29",
-          "collected_at": "2026-12-29T13:33:45+09:00",
-          "summary": "Product quality and safety",
+          "title": "EU wheat higher as Chicago bounces and euro slips",
+          "url": "https://www.thepoultrysite.com/news/2026/12/eu-wheat-higher-as-chicago-bounces-and-euro-slips",
+          "published_date": "2026-12-31",
+          "collected_at": "2026-12-31T12:25:33+09:00",
+          "summary": "EU wheat higher as Chicago bounces and euro slips",
           "category": "Unclassified",
           "species": [
             "Multi-species"
